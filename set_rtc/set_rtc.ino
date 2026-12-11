@@ -2,10 +2,10 @@
 #include <RTClib.h>
 
 const int TAHUN = 2026;
-const int BULAN = 11;
-const int TANGGAL = 29;
-const int JAM = 15;
-const int MENIT = 24;
+const int BULAN = 12;
+const int TANGGAL = 9;
+const int JAM = 13;
+const int MENIT = 11;
 const int DETIK = 0;
 
 const int PIN_TOMBOL = 4;
